@@ -1,0 +1,43 @@
+*,
+*::before,
+*::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+.og-card {
+    transition: all .25s ease-in-out;
+    position: relative;
+    border-radius: 5%;
+    width: 225px;
+    aspect-ratio: 1/1.4;    /* height: 400px; */
+    background-size: contain;
+    background-image:url(https://occ-0-2040-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABUvQbIPXgpCDdCjDU1Ln9Hz_T9K4QWOeRqDC0_AqSS0EoDHnd3HZNvdU660QoLXfYN1J1onlnVJ6me4utt0EuPA35nq3AvkxOz4.jpg?r=00a);
+    cursor: pointer;
+}
+
+.og-card span {
+    position: absolute;
+    font-size: 140px;
+    left: -20px;
+    bottom: -20px;
+
+
+    font-family: sans-serif;
+    font-weight: 700;
+    -webkit-text-stroke: 2px;
+    -webkit-text-stroke-color: white;
+}
+
+.og-card:hover {
+    transform: scale(1.04);
+}
